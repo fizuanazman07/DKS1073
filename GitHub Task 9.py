@@ -1,0 +1,5 @@
+name = (input("Insert Student name = "))
+a = float(input("input Bahasa Melayu marks = "))
+b = float(input("input English marks = "))
+c = float(input("input Mathematic marks = "))
+print(name,"average marks",(a+b+c)/3)
